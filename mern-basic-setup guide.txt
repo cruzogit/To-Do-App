@@ -1,0 +1,31 @@
+SET UP DEVELOPMENT ENVIRONMENT:
+
+install node in browser 
+=> after installation check the version by using(-v)in command prompt
+=> if it shows the version 
+--------now you successfully installed node in our windows--------
+
+
+create a folder in  file explorer
+=> open the folder in vs code 
+
+IN vs code => open the terminal
+>>>npm init 
+=>it creating a new node project(package.json) that contains the project details
+
+BACKEND SETUP:
+
+create a file server.js(or)main.js in vs code explorer
+IN vs code => open the terminal
+>>>npm install express(import this in code)
+
+start routings =>
+
+INTEGRATING MONGO DB :
+
+install mongodb Compass in browser 
+after setup:
+IN vs code => open the terminal
+>>>npm install mongoose(import this in code)
+integrate with our server by
+mongoose.connect('mongodb://localhost:27017/mern-app')
